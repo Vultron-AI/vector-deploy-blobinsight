@@ -1,0 +1,97 @@
+/*
+ * Dark — tokens.css
+ * NEVER remove or move from path: frontend/src/styles/tokens.css
+ */
+
+:root {
+  /* ── Base Palette: Dark Scale ── */
+  --palette-dark-50: #0B0D12;
+  --palette-dark-100: #11141C;
+  --palette-dark-200: #1A1F2B;
+  --palette-dark-300: #242B3A;
+  --palette-dark-400: #3A4254;
+  --palette-dark-500: #525C72;
+  --palette-dark-600: #7A859A;
+  --palette-dark-700: #A2A9B9;
+  --palette-dark-800: #C8CDD9;
+  --palette-dark-900: #E5E7EB;
+
+  /* ── Base Palette: Accent ── */
+  --palette-primary: #7C83FB;
+  --palette-primary-hover: #6A6FF2;
+  --palette-primary-light: #1E223A;
+
+  /* ── Base Palette: Status ── */
+  --palette-green-400: #4ADE80;
+  --palette-yellow-400: #FACC15;
+  --palette-red-400: #F87171;
+  --palette-blue-400: #60A5FA;
+
+  /* ── Semantic Tokens ── */
+  --color-bg: #0B0D12;
+  --color-surface: #141821;
+  --color-surface-alt: #1C2230;
+  --color-fg: #E5E7EB;
+  --color-muted: var(--palette-dark-500);
+  --color-text-secondary: var(--palette-dark-600);
+
+  --color-accent: var(--palette-primary);
+  --color-accent-hover: var(--palette-primary-hover);
+  --color-focus-ring: var(--palette-primary-light);
+
+  --color-border: var(--palette-dark-200);
+  --color-border-hover: var(--palette-dark-300);
+
+  --color-success: var(--palette-green-400);
+  --color-warning: var(--palette-yellow-400);
+  --color-error: var(--palette-red-400);
+  --color-info: var(--palette-blue-400);
+
+  --color-chart-1: #7C83FB;
+  --color-chart-2: #4ADE80;
+  --color-chart-3: #FACC15;
+  --color-chart-4: #A78BFA;
+  --color-chart-5: #F472B6;
+
+  /* ── Landing Page Decorative ── */
+  --lp-orb-accent: rgba(124, 131, 251, 0.05);
+  --lp-orb-accent-2: rgba(124, 131, 251, 0.04);
+  --lp-orb-surface: rgba(26, 31, 43, 0.6);
+  --lp-overlay-start: rgba(11, 13, 18, 0.6);
+  --lp-overlay-mid: rgba(11, 13, 18, 0.85);
+  --lp-border-subtle: rgba(26, 31, 43, 0.5);
+  --lp-accent-border-light: rgba(124, 131, 251, 0.2);
+  --lp-accent-border-medium: rgba(124, 131, 251, 0.3);
+  --lp-hero-text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.5rem;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+
+  --motion-fast: 150ms;
+  --motion-normal: 300ms;
+
+  /* ── Typography Tokens ── */
+  --font-heading: 'Merriweather', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+}

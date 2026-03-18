@@ -1,0 +1,790 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-17T23:57:54.708021+00:00",
+  "files": [
+    {
+      "path": ".claude.json",
+      "file_type": "json",
+      "size": 2546,
+      "hash": "d8d97b58624651ec0680914c93f1c87dc72439891044f7f61484f813800f8fb3",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": ".config/fish/conf.d/uv.env.fish",
+      "file_type": "fish",
+      "size": 36,
+      "hash": "2c9053b8925a72cdcc29564127b0bc5f3f8a1a8a40aced698b24c1b4de0822f8",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": ".config/uv/uv-receipt.json",
+      "file_type": "json",
+      "size": 317,
+      "hash": "e9e944c3e74f188932ae501756b923a58d7ab5e12be3c85c998832f07287f5f7",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": ".templates/project.md",
+      "file_type": "md",
+      "size": 3075,
+      "hash": "7856245337f1c3265e69e83098b8c265811631f4021e729ec1671ecda582c8e2",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": ".templates/questioning.md",
+      "file_type": "md",
+      "size": 8804,
+      "hash": "670dc3ef85ad44898f8719779ec68d2b3f88379ad7be0829870f8c99ec826bf7",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/Makefile",
+      "file_type": "bin",
+      "size": 733,
+      "hash": "fdb6221d594483ab0a30022185e76a63ce5142c640bacb757a0fa489eddd1aac",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/apps.py",
+      "file_type": "py",
+      "size": 184,
+      "hash": "49b21fd425aeeff680bb5ecc10abec1f055f69e16841b5fe972848ec984e0d4d",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/migrations/0001_initial.py",
+      "file_type": "py",
+      "size": 2815,
+      "hash": "571f5ee0d204ccc93059e1357ec8f15d3884534c8f06b689cd68ad46c5e8def2",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/migrations/0002_add_vector_user_id.py",
+      "file_type": "py",
+      "size": 537,
+      "hash": "852c02b36ed2ce7970a800301f3e840ec35ffe5e9749648fc9bfd99cbf8dded2",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/migrations/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/models.py",
+      "file_type": "py",
+      "size": 2015,
+      "hash": "fdfe11b3309cc444859d36bf3c33609f7e3efe818021197c4c84aed5b9536959",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/serializers.py",
+      "file_type": "py",
+      "size": 589,
+      "hash": "c9ef08855926d3ec51f309b6935a2420fe94be82a28ce9640f7f0bd5095eb26d",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/tests/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/tests/helpers.py",
+      "file_type": "py",
+      "size": 991,
+      "hash": "ebf83f3c0225668756ae6552fa35b4a69f24547bc3a4bd8ef013ed09daf21cf9",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/tests/test_user_views.py",
+      "file_type": "py",
+      "size": 3342,
+      "hash": "701b4637eef790651d5fc88db025f6b3a4f0e5ac030f955b1ee23d4109dcf1e8",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/urls.py",
+      "file_type": "py",
+      "size": 550,
+      "hash": "5b3b2916914da229f1a12ce7d6c5ee888121c2697528b5ca37c490eea33543e1",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/views.py",
+      "file_type": "py",
+      "size": 1790,
+      "hash": "c59bab72f83a92703b0b6caca77b6e7cd20d642169889b754ef5e2facbbbd042",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/accounts/views_auth_token.py",
+      "file_type": "py",
+      "size": 12732,
+      "hash": "569dfab2f959b528562e88607a703bc2fca7e34c320cf9d73d3ae013246e7cd7",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/chat/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/chat/apps.py",
+      "file_type": "py",
+      "size": 176,
+      "hash": "423f08a92a5f19d0690b1f1e1eecfab8a0bf5d589e7379ce12079eb4cefef106",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/chat/tests/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/chat/tests/test_chat.py",
+      "file_type": "py",
+      "size": 2948,
+      "hash": "e02e0a541d23081db8f9b39b158057686dfa6393cf85dce525eef67823456481",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/chat/urls.py",
+      "file_type": "py",
+      "size": 164,
+      "hash": "bcc0d7cf9cc0c6a978f7d5c82e171242b34d914650b2b523a52feb618ff73b54",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/chat/views.py",
+      "file_type": "py",
+      "size": 4222,
+      "hash": "9efa1e63a6cfcf7e8e511bd0617ef24be80ade286cefa01c5795572981954fb0",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/config/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/config/settings.py",
+      "file_type": "py",
+      "size": 9592,
+      "hash": "ebf2fb1f97cf042e814f7006e277096c46851e19987e5d2eea4293c505528e61",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/config/urls.py",
+      "file_type": "py",
+      "size": 614,
+      "hash": "b5fb9a90226534e15171d140fba33719f0ad286cb98a92934ab3179dd4232787",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/config/views.py",
+      "file_type": "py",
+      "size": 1018,
+      "hash": "86e805d24344e3c504275539588b7366a0939826a61d187878a9229c57eb92d3",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/config/wsgi.py",
+      "file_type": "py",
+      "size": 202,
+      "hash": "805e9a28d51ab873da5a33666e72525b1bae6c8fb0ed948ad9ada0d73393d445",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/conftest.py",
+      "file_type": "py",
+      "size": 506,
+      "hash": "99234c7ceb72d3b6340bb75a7a92cf5f536efb18e1626f60083c903979800d2c",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/connectors/connector_llm.py",
+      "file_type": "py",
+      "size": 7733,
+      "hash": "72944cbe044bfd1bbe129863de31a447c4d1c4ac5e00bdebcab9af1a32edb0b3",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/apps.py",
+      "file_type": "py",
+      "size": 178,
+      "hash": "9396a8935504876f5608827d09dbd9ad25de24f8b9004b194905209b13b40036",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/migrations/0001_initial.py",
+      "file_type": "py",
+      "size": 1209,
+      "hash": "dc3c437f46799ac22d6bf4fefd3f7f50640460cf934e0ff3e0b5c80517deab3b",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/migrations/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/models.py",
+      "file_type": "py",
+      "size": 667,
+      "hash": "f101e6a2ac79fced2cabc2267c9f259a928988483e81dff10c43efd3b704c92c",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/serializers.py",
+      "file_type": "py",
+      "size": 325,
+      "hash": "1a0ac68904ece26b48e71708d0f4517be9c30a0f2c3d0e8a076530bca712446b",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/tests/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/tests/test_upload.py",
+      "file_type": "py",
+      "size": 1421,
+      "hash": "17f7122e7d7f4e7add1c8e6af3a4797b6834683d7c267956161817d71e165e66",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/urls.py",
+      "file_type": "py",
+      "size": 191,
+      "hash": "69952a585358ca1f754ec9122618370d98cf6bf84fb2d175a147c3312f43ea1f",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/files/views.py",
+      "file_type": "py",
+      "size": 1023,
+      "hash": "bf7c5a36d5fcff7a88881906970b9acf19d0da46a2b5fc814fc034e48fc8312d",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/manage.py",
+      "file_type": "py",
+      "size": 559,
+      "hash": "867f2da3e4489a068a36a60846fb96f5a2e6354c91fe8f28dbb92fb41f57c68f",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/media/uploads/2026/03/17/test.txt",
+      "file_type": "txt",
+      "size": 11,
+      "hash": "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/media/uploads/2026/03/17/test_j35fdQM.txt",
+      "file_type": "txt",
+      "size": 11,
+      "hash": "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/mypy.ini",
+      "file_type": "ini",
+      "size": 840,
+      "hash": "581ff782a5411f6ccc4935066f1c533b5a32461eb7472c82b55c8eba2fe3cfcd",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/prospector.yml",
+      "file_type": "yml",
+      "size": 323,
+      "hash": "aed8a73cd98900152421fae105585a04b9e438037ccfe8082caa63c961d3c204",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/pyproject.toml",
+      "file_type": "toml",
+      "size": 1342,
+      "hash": "742a11d1f5e7b779ab9c44a1efdc2590e3043bb7ccc0df6e00dda2f2e9f086b1",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/pytest.ini",
+      "file_type": "ini",
+      "size": 214,
+      "hash": "fcc8dd8a349b936556d192173dcaf1f39bd8280e7e55c98afd07f209b668c199",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/shared/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/shared/authentication.py",
+      "file_type": "py",
+      "size": 3291,
+      "hash": "c5170dcd90cf9e158e0c1807e6f97ec42aee235cd8cdf02df9c11b22c31bc268",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/shared/models.py",
+      "file_type": "py",
+      "size": 467,
+      "hash": "60fab48bd4a563f6a03ad213de78a764e60bedca5845e4a4fcf5aa70534732d3",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/shared/tests/__init__.py",
+      "file_type": "py",
+      "size": 0,
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/shared/tests/helpers.py",
+      "file_type": "py",
+      "size": 382,
+      "hash": "1e58e47c46f23bb8ba1614df0a3b1da986010e2a190728806e7feb3d52351124",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "backend/uv.lock",
+      "file_type": "lock",
+      "size": 171231,
+      "hash": "166516bbeccbe2c965fca29acf54cd3bdab817dde954a5cbc15b0ec3d204789d",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/.env",
+      "file_type": "env",
+      "size": 144,
+      "hash": "10e06458c058fb1180711d96f94b1c7c3d5b610e4d60e91dd08e62efecff07c3",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/eslint.config.js",
+      "file_type": "js",
+      "size": 1462,
+      "hash": "663022a1ee9d2725e1629f7208bf521a10ae31064470be5184eb7aad43793a7d",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/index.html",
+      "file_type": "html",
+      "size": 400,
+      "hash": "16872e477d9ff0f893192fed5009c04ca2a57c4651badf2ba076b45430f9abeb",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "file_type": "json",
+      "size": 208578,
+      "hash": "a283de597c8681d17ea43be274d2573c09873a9c7865036fa313529c4130d36d",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/package.json",
+      "file_type": "json",
+      "size": 1282,
+      "hash": "c2e319b0e41ec67127c603675ba34ba9f2fa21eab683d742ab5768c5c27ebb96",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/playwright.config.ts",
+      "file_type": "ts",
+      "size": 757,
+      "hash": "81cecff7abc0ac369583994126be9456170989f85781d8045ace15cfde517168",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/postcss.config.js",
+      "file_type": "js",
+      "size": 80,
+      "hash": "190c877db466995bf1482f4a16abd06e04a89ede3119341e2a86ff96e1737b27",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "file_type": "tsx",
+      "size": 1142,
+      "hash": "bb3f7e82a8ac0aad26d26dbce4796d78b2811e2dcdf3dad057a818543a079ec5",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/auth/LoginButton.tsx",
+      "file_type": "tsx",
+      "size": 1434,
+      "hash": "c1eec6a8c3f5361e3341e45324f5c608df81c62791ad9a01b5a5f030a32a3f4d",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/auth/SignupButton.tsx",
+      "file_type": "tsx",
+      "size": 1489,
+      "hash": "fcc6401750a2aa6768412bd61197f8f5c188ef3688269dc8213e02f8c14f2d2e",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/landing/FeatureCard.tsx",
+      "file_type": "tsx",
+      "size": 2328,
+      "hash": "8ffe5b73381e3a6ef2e153b431830ddcb6a026ea0ec34a491c0a45a76cf00632",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/ui/Button.tsx",
+      "file_type": "tsx",
+      "size": 2544,
+      "hash": "728b0067182366a2f3d0655784c412767fac85aaefa3061dfd2b86fa10a82f63",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/ui/Dialog.tsx",
+      "file_type": "tsx",
+      "size": 16359,
+      "hash": "225df671cc37f1a506fb67680e55077831bd6872963771a2ed20f0fc52156373",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/ui/DialogProvider.tsx",
+      "file_type": "tsx",
+      "size": 7831,
+      "hash": "7b8dfcb328af0002580984ae006664d9b71cacf844f2042d63eed1c201a09ab0",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/ui/Select.tsx",
+      "file_type": "tsx",
+      "size": 4751,
+      "hash": "83478aca6d6da8b170a8fb4f44139eb2dde56daa3458e5db6bd63cb7c47c49b8",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/ui/Spinner.tsx",
+      "file_type": "tsx",
+      "size": 808,
+      "hash": "5326d0066a1521cda050c96cc53514527a767fc0f9efe8174c9431fe505f7fd0",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/components/ui/index.ts",
+      "file_type": "ts",
+      "size": 1358,
+      "hash": "d8d05f2e45146d82b43a0d9e843264fc89eef889af9cf95f02fd5ce006bc3c1e",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/hooks/useAuth.ts",
+      "file_type": "ts",
+      "size": 3962,
+      "hash": "5b82a3157a02bd40e274a04a5cc66dbde5866c696279c18fcbaa29c9d33c2f56",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "file_type": "css",
+      "size": 196,
+      "hash": "07c8f44a26157cef9cb85db03f337fe6349ec04e38ac70ca677238f8d97525cc",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/lib/utils.ts",
+      "file_type": "ts",
+      "size": 162,
+      "hash": "ff921c166bb24cf96d42b74a1431d89e8a1f6fc923cb4a12c5bebed3ab3e4d2f",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "file_type": "tsx",
+      "size": 230,
+      "hash": "6e9e5807fcbd48b75a96db5cbef36c996262196be42e6d4760dc86babbe61ad2",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/pages/AuthCallback.tsx",
+      "file_type": "tsx",
+      "size": 2923,
+      "hash": "de710042ce6156257f163f3ca142e425b66c7a8584c171755345ee5c32e3b4f9",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/pages/LandingPage.tsx",
+      "file_type": "tsx",
+      "size": 19332,
+      "hash": "1cef36a32b22a2672f27e3c4b303c3cec4671561f838b3a03983bbdd51f4c7ca",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/pages/MainPage.tsx",
+      "file_type": "tsx",
+      "size": 13877,
+      "hash": "256ab78a2d1949e4bfa85b87657a1bbd07e17e9282ea8b6f31604dcd3f463218",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/services/api.ts",
+      "file_type": "ts",
+      "size": 5381,
+      "hash": "606f83807bb0f6d9d84b84a0f0de2fb06377cf1b845a9d8572ddbf16c3f940f9",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/services/filesApi.ts",
+      "file_type": "ts",
+      "size": 837,
+      "hash": "e9576d4bc9e132b5831fc572d9cafe1998cdb8fe082832f45e67e2314253edd1",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/styles/tokens.css",
+      "file_type": "css",
+      "size": 2892,
+      "hash": "7ed179db11bb4773ac803e74be7b83114d2715154d8459ac97beeef3dcc34f48",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/types/axios.d.ts",
+      "file_type": "ts",
+      "size": 109,
+      "hash": "8042ca3dc66807d1bfdeeda54dbc6d5920a4bcd08578352b87c57b28d1ade0c3",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "file_type": "ts",
+      "size": 155,
+      "hash": "fd94fd489f6e6dd33677a36d895bdb828daa35c80cbcc9c1cd099c9e16636284",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/tailwind.config.js",
+      "file_type": "js",
+      "size": 182,
+      "hash": "2248bf828c19499e4a34a9d6696bc862cd53989239b7b4a61a76eef20bfacb79",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/tests/e2e/app.spec.ts",
+      "file_type": "ts",
+      "size": 1788,
+      "hash": "e6e67182da27c56cb20b0b5969efd8a2efc646579f91c9145cb74b9e2f1e12d1",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/tests/e2e/main-page.spec.ts",
+      "file_type": "ts",
+      "size": 1324,
+      "hash": "e02bb39a90afd1c20b0471935c06189d828e77ef886215b5936f911cd6f8836f",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/tsconfig.app.json",
+      "file_type": "json",
+      "size": 573,
+      "hash": "8c858c07c42fa9efc5c857daa4bd9545a9b8ec01963db15562805dec7b90e036",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/tsconfig.app.tsbuildinfo",
+      "file_type": "tsbuildinfo",
+      "size": 624,
+      "hash": "787b2a43d718cde04fcbed17d6301de764a52a57778e3dba8263821ae5c30691",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "file_type": "json",
+      "size": 119,
+      "hash": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/tsconfig.node.json",
+      "file_type": "json",
+      "size": 435,
+      "hash": "e7e3cf511bcf2b1916169b18af2c2c0d44d06ad71ccb891197da3763e2230b86",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/tsconfig.node.tsbuildinfo",
+      "file_type": "tsbuildinfo",
+      "size": 47,
+      "hash": "e8dd9e113517e3b0c8342873ebd8bde559a18f6c014c9e8c8c5e30d357114027",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "file_type": "ts",
+      "size": 420,
+      "hash": "8ae8be511d0fb1bcf3c7839e8061700312cf3a8a9b23ef471fe651d772e62da6",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "project/artifacts/.gitkeep",
+      "file_type": "gitkeep",
+      "size": 234,
+      "hash": "07e9fa525815e867dc4c9f125c6fce63173ba70fbd0fe4a3b0ce96550042fe0f",
+      "required_at_runtime": false,
+      "classification": "persist"
+    },
+    {
+      "path": "project/artifacts/ExecutionSummary.md",
+      "file_type": "md",
+      "size": 880,
+      "hash": "2bfdaf2fc919713026eb81c999c2539a3d8d2e347f7f2f88a3ebbf0e94b35924",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "project/artifacts/Plan.md",
+      "file_type": "md",
+      "size": 9127,
+      "hash": "02981a67d6e21ec64d1cdee77edbbffea6ca07d9eb273dc97bc12127f6fc2655",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "project/artifacts/Project.md",
+      "file_type": "md",
+      "size": 3445,
+      "hash": "26ef77d8fd76425f0bc56182fbc5c18f6765bcfd4ebc889103ec253dfe6c5f08",
+      "required_at_runtime": true,
+      "classification": "persist"
+    },
+    {
+      "path": "project/artifacts/design-style-guide.md",
+      "file_type": "md",
+      "size": 7653,
+      "hash": "743ecfa6d8030b7fdc26c34a40b515cee852a7c14be7aad56993daf7f4e23569",
+      "required_at_runtime": true,
+      "classification": "persist"
+    }
+  ]
+}
